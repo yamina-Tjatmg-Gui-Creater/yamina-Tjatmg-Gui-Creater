@@ -1,12 +1,7 @@
-- 👋 Hi, I’m @yamina-Tjatmg-Gui-Creater
-- 👀 I’m interested in ... lythm game
-- 🌱 I’m currently learning ... 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# もちぴな終焉を視る者です→ヤミナ
 
-<!---
-yamina-Tjatmg-Gui-Creater/yamina-Tjatmg-Gui-Creater is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+↑何　何　何
+
+曲作ります　なんと、2026年現在、高校受験の14歳
+
+じゅけんこわいよー；；
